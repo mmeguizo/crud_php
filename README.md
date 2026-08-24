@@ -137,7 +137,7 @@ The flow is:
 
 ```php
 require_once 'db.php';
-```
+``` 
 
 This loads another PHP file. `require_once` prevents the same file from being loaded more than once during one request. It lets multiple pages share the database connection code instead of copying it.
 
@@ -263,5 +263,6 @@ When something does not work, trace the request in this order:
 8. **CSS:** Does the added class have the expected visual effect?
 
 This order moves from the first possible failure to the last and prevents guessing.
-#   c r u d _ p h p  
+#   c r u d _ p h p 
+ 
  
